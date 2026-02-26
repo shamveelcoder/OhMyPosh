@@ -54,13 +54,13 @@
         {
           "foreground": "#cd5e42",
           "style": "plain",
-          "template": "\ue3bf ",
+          "template": "{{ if not .Segments.Claude }}\ue3bf {{ end }}",
           "type": "root"
         },
         {
           "foreground": "#CD4277",
           "style": "plain",
-          "template": "# ",
+          "template": "{{ if not .Segments.Claude }}# {{ end }}",
           "type": "text"
         }
       ],
